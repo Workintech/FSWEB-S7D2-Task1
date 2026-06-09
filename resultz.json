@@ -1,0 +1,168 @@
+{
+  "numTotalTestSuites": 1,
+  "numPassedTestSuites": 1,
+  "numFailedTestSuites": 0,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 9,
+  "numPassedTests": 0,
+  "numFailedTests": 9,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "startTime": 1704254398566,
+  "success": false,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " Login component'inde usehistory kullanılmış",
+          "status": "failed",
+          "title": "Login component'inde usehistory kullanılmış",
+          "duration": 17,
+          "failureMessages": [
+            "expected false to be true // Object.is equality"
+          ],
+          "location": {
+            "line": 32,
+            "column": 46
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " Login component'inde form verileri için useState kullanılmış ve başlangıç değeri tanımlanmış",
+          "status": "failed",
+          "title": "Login component'inde form verileri için useState kullanılmış ve başlangıç değeri tanımlanmış",
+          "duration": 3,
+          "failureMessages": [
+            "expected false to be true // Object.is equality"
+          ],
+          "location": {
+            "line": 36,
+            "column": 43
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " Login component'inde handleChange fonksiyonu tanımlanmış",
+          "status": "failed",
+          "title": "Login component'inde handleChange fonksiyonu tanımlanmış",
+          "duration": 2,
+          "failureMessages": [
+            "expected false to be true // Object.is equality"
+          ],
+          "location": {
+            "line": 41,
+            "column": 46
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " Login component'inde handleSubmit fonksiyonu tanımlanmış",
+          "status": "failed",
+          "title": "Login component'inde handleSubmit fonksiyonu tanımlanmış",
+          "duration": 2,
+          "failureMessages": [
+            "expected false to be true // Object.is equality"
+          ],
+          "location": {
+            "line": 45,
+            "column": 46
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " handleSubmit'de preventDefault() tanımlanmış",
+          "status": "failed",
+          "title": "handleSubmit'de preventDefault() tanımlanmış",
+          "duration": 2,
+          "failureMessages": [
+            "Cannot read properties of undefined (reading 'includes')"
+          ],
+          "location": {
+            "line": 59,
+            "column": 37
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " handleSubmit'de axios get isteği yapılmış",
+          "status": "failed",
+          "title": "handleSubmit'de axios get isteği yapılmış",
+          "duration": 2,
+          "failureMessages": [
+            "expected false to be true // Object.is equality"
+          ],
+          "location": {
+            "line": 55,
+            "column": 49
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " Login form test kullanıcısı bilgileri ile doldurulunca doğru sayfaya yönleniyor",
+          "status": "failed",
+          "title": "Login form test kullanıcısı bilgileri ile doldurulunca doğru sayfaya yönleniyor",
+          "duration": 1307,
+          "failureMessages": [
+            "Unable to find an element with the text: /electronics/i. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.\n\nIgnored nodes: comments, script, style\n\u001b[36m<body>\u001b[39m\n  \u001b[36m<div>\u001b[39m\n    \u001b[36m<header>\u001b[39m\n      \u001b[36m<h1>\u001b[39m\n        \u001b[0mWiStore Products\u001b[0m\n      \u001b[36m</h1>\u001b[39m\n      \u001b[36m<button\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\"btn btn-primary\"\u001b[39m\n        \u001b[33mtype\u001b[39m=\u001b[32m\"button\"\u001b[39m\n      \u001b[36m>\u001b[39m\n        \u001b[0mLogin\u001b[0m\n      \u001b[36m</button>\u001b[39m\n    \u001b[36m</header>\u001b[39m\n    \u001b[36m<div\u001b[39m\n      \u001b[33mclass\u001b[39m=\u001b[32m\"content-section\"\u001b[39m\n    \u001b[36m>\u001b[39m\n      \u001b[36m<form\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\"\"\u001b[39m\n      \u001b[36m>\u001b[39m\n        \u001b[36m<div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"mb-3\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[36m<label\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-label\"\u001b[39m\n            \u001b[33mfor\u001b[39m=\u001b[32m\"exampleEmail\"\u001b[39m\n          \u001b[36m>\u001b[39m\n            \u001b[0mEmail\u001b[0m\n          \u001b[36m</label>\u001b[39m\n          \u001b[36m<input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-control\"\u001b[39m\n            \u001b[33mid\u001b[39m=\u001b[32m\"exampleEmail\"\u001b[39m\n            \u001b[33mname\u001b[39m=\u001b[32m\"email\"\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\"Enter your email\"\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\"email\"\u001b[39m\n          \u001b[36m/>\u001b[39m\n        \u001b[36m</div>\u001b[39m\n        \u001b[36m<div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"mb-3\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[36m<label\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-label\"\u001b[39m\n            \u001b[33mfor\u001b[39m=\u001b[32m\"examplePassword\"\u001b[39m\n          \u001b[36m>\u001b[39m\n            \u001b[0mPassword\u001b[0m\n          \u001b[36m</label>\u001b[39m\n          \u001b[36m<input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-control\"\u001b[39m\n            \u001b[33mid\u001b[39m=\u001b[32m\"examplePassword\"\u001b[39m\n            \u001b[33mname\u001b[39m=\u001b[32m\"password\"\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\"Enter your password \"\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\"password\"\u001b[39m\n          \u001b[36m/>\u001b[39m\n        \u001b[36m</div>\u001b[39m\n        \u001b[36m<button\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"btn btn-primary\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[0mSign In\u001b[0m\n        \u001b[36m</button>\u001b[39m\n      \u001b[36m</form>\u001b[39m\n    \u001b[36m</div>\u001b[39m\n    \u001b[36m<footer>\u001b[39m\n      \u001b[36m<p>\u001b[39m\n        \u001b[0mCopyright @ 2023\u001b[0m\n      \u001b[36m</p>\u001b[39m\n    \u001b[36m</footer>\u001b[39m\n    \u001b[36m<div\u001b[39m\n      \u001b[33mdata-testid\u001b[39m=\u001b[32m\"location-display\"\u001b[39m\n    \u001b[36m>\u001b[39m\n      \u001b[0m/\u001b[0m\n    \u001b[36m</div>\u001b[39m\n  \u001b[36m</div>\u001b[39m\n\u001b[36m</body>\u001b[39m\n\nIgnored nodes: comments, script, style\n\u001b[36m<body>\u001b[39m\n  \u001b[36m<div>\u001b[39m\n    \u001b[36m<header>\u001b[39m\n      \u001b[36m<h1>\u001b[39m\n        \u001b[0mWiStore Products\u001b[0m\n      \u001b[36m</h1>\u001b[39m\n      \u001b[36m<button\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\"btn btn-primary\"\u001b[39m\n        \u001b[33mtype\u001b[39m=\u001b[32m\"button\"\u001b[39m\n      \u001b[36m>\u001b[39m\n        \u001b[0mLogin\u001b[0m\n      \u001b[36m</button>\u001b[39m\n    \u001b[36m</header>\u001b[39m\n    \u001b[36m<div\u001b[39m\n      \u001b[33mclass\u001b[39m=\u001b[32m\"content-section\"\u001b[39m\n    \u001b[36m>\u001b[39m\n      \u001b[36m<form\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\"\"\u001b[39m\n      \u001b[36m>\u001b[39m\n        \u001b[36m<div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"mb-3\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[36m<label\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-label\"\u001b[39m\n            \u001b[33mfor\u001b[39m=\u001b[32m\"exampleEmail\"\u001b[39m\n          \u001b[36m>\u001b[39m\n            \u001b[0mEmail\u001b[0m\n          \u001b[36m</label>\u001b[39m\n          \u001b[36m<input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-control\"\u001b[39m\n            \u001b[33mid\u001b[39m=\u001b[32m\"exampleEmail\"\u001b[39m\n            \u001b[33mname\u001b[39m=\u001b[32m\"email\"\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\"Enter your email\"\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\"email\"\u001b[39m\n          \u001b[36m/>\u001b[39m\n        \u001b[36m</div>\u001b[39m\n        \u001b[36m<div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"mb-3\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[36m<label\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-label\"\u001b[39m\n            \u001b[33mfor\u001b[39m=\u001b[32m\"examplePassword\"\u001b[39m\n          \u001b[36m>\u001b[39m\n            \u001b[0mPassword\u001b[0m\n          \u001b[36m</label>\u001b[39m\n          \u001b[36m<input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-control\"\u001b[39m\n            \u001b[33mid\u001b[39m=\u001b[32m\"examplePassword\"\u001b[39m\n            \u001b[33mname\u001b[39m=\u001b[32m\"password\"\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\"Enter your password \"\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\"password\"\u001b[39m\n          \u001b[36m/>\u001b[39m\n        \u001b[36m</div>\u001b[39m\n        \u001b[36m<button\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"btn btn-primary\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[0mSign In\u001b[0m\n        \u001b[36m</button>\u001b[39m\n      \u001b[36m</form>\u001b[39m\n    \u001b[36m</div>\u001b[39m\n    \u001b[36m<footer>\u001b[39m\n      \u001b[36m<p>\u001b[39m\n        \u001b[0mCopyright @ 2023\u001b[0m\n      \u001b[36m</p>\u001b[39m\n    \u001b[36m</footer>\u001b[39m\n    \u001b[36m<div\u001b[39m\n      \u001b[33mdata-testid\u001b[39m=\u001b[32m\"location-display\"\u001b[39m\n    \u001b[36m>\u001b[39m\n      \u001b[0m/\u001b[0m\n    \u001b[36m</div>\u001b[39m\n  \u001b[36m</div>\u001b[39m\n\u001b[36m</body>\u001b[39m"
+          ],
+          "location": {
+            "line": 162,
+            "column": 27
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " Login form yanlış email, doğru password ile doldurulunca error sayfasına yönleniyor",
+          "status": "failed",
+          "title": "Login form yanlış email, doğru password ile doldurulunca error sayfasına yönleniyor",
+          "duration": 1285,
+          "failureMessages": [
+            "Unable to find an element with the text: /error. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.\n\nIgnored nodes: comments, script, style\n\u001b[36m<body>\u001b[39m\n  \u001b[36m<div>\u001b[39m\n    \u001b[36m<header>\u001b[39m\n      \u001b[36m<h1>\u001b[39m\n        \u001b[0mWiStore Products\u001b[0m\n      \u001b[36m</h1>\u001b[39m\n      \u001b[36m<button\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\"btn btn-primary\"\u001b[39m\n        \u001b[33mtype\u001b[39m=\u001b[32m\"button\"\u001b[39m\n      \u001b[36m>\u001b[39m\n        \u001b[0mLogin\u001b[0m\n      \u001b[36m</button>\u001b[39m\n    \u001b[36m</header>\u001b[39m\n    \u001b[36m<div\u001b[39m\n      \u001b[33mclass\u001b[39m=\u001b[32m\"content-section\"\u001b[39m\n    \u001b[36m>\u001b[39m\n      \u001b[36m<form\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\"\"\u001b[39m\n      \u001b[36m>\u001b[39m\n        \u001b[36m<div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"mb-3\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[36m<label\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-label\"\u001b[39m\n            \u001b[33mfor\u001b[39m=\u001b[32m\"exampleEmail\"\u001b[39m\n          \u001b[36m>\u001b[39m\n            \u001b[0mEmail\u001b[0m\n          \u001b[36m</label>\u001b[39m\n          \u001b[36m<input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-control\"\u001b[39m\n            \u001b[33mid\u001b[39m=\u001b[32m\"exampleEmail\"\u001b[39m\n            \u001b[33mname\u001b[39m=\u001b[32m\"email\"\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\"Enter your email\"\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\"email\"\u001b[39m\n          \u001b[36m/>\u001b[39m\n        \u001b[36m</div>\u001b[39m\n        \u001b[36m<div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"mb-3\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[36m<label\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-label\"\u001b[39m\n            \u001b[33mfor\u001b[39m=\u001b[32m\"examplePassword\"\u001b[39m\n          \u001b[36m>\u001b[39m\n            \u001b[0mPassword\u001b[0m\n          \u001b[36m</label>\u001b[39m\n          \u001b[36m<input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-control\"\u001b[39m\n            \u001b[33mid\u001b[39m=\u001b[32m\"examplePassword\"\u001b[39m\n            \u001b[33mname\u001b[39m=\u001b[32m\"password\"\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\"Enter your password \"\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\"password\"\u001b[39m\n          \u001b[36m/>\u001b[39m\n        \u001b[36m</div>\u001b[39m\n        \u001b[36m<button\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"btn btn-primary\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[0mSign In\u001b[0m\n        \u001b[36m</button>\u001b[39m\n      \u001b[36m</form>\u001b[39m\n    \u001b[36m</div>\u001b[39m\n    \u001b[36m<footer>\u001b[39m\n      \u001b[36m<p>\u001b[39m\n        \u001b[0mCopyright @ 2023\u001b[0m\n      \u001b[36m</p>\u001b[39m\n    \u001b[36m</footer>\u001b[39m\n    \u001b[36m<div\u001b[39m\n      \u001b[33mdata-testid\u001b[39m=\u001b[32m\"location-display\"\u001b[39m\n    \u001b[36m>\u001b[39m\n      \u001b[0m/\u001b[0m\n    \u001b[36m</div>\u001b[39m\n  \u001b[36m</div>\u001b[39m\n\u001b[36m</body>\u001b[39m\n\nIgnored nodes: comments, script, style\n\u001b[36m<body>\u001b[39m\n  \u001b[36m<div>\u001b[39m\n    \u001b[36m<header>\u001b[39m\n      \u001b[36m<h1>\u001b[39m\n        \u001b[0mWiStore Products\u001b[0m\n      \u001b[36m</h1>\u001b[39m\n      \u001b[36m<button\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\"btn btn-primary\"\u001b[39m\n        \u001b[33mtype\u001b[39m=\u001b[32m\"button\"\u001b[39m\n      \u001b[36m>\u001b[39m\n        \u001b[0mLogin\u001b[0m\n      \u001b[36m</button>\u001b[39m\n    \u001b[36m</header>\u001b[39m\n    \u001b[36m<div\u001b[39m\n      \u001b[33mclass\u001b[39m=\u001b[32m\"content-section\"\u001b[39m\n    \u001b[36m>\u001b[39m\n      \u001b[36m<form\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\"\"\u001b[39m\n      \u001b[36m>\u001b[39m\n        \u001b[36m<div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"mb-3\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[36m<label\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-label\"\u001b[39m\n            \u001b[33mfor\u001b[39m=\u001b[32m\"exampleEmail\"\u001b[39m\n          \u001b[36m>\u001b[39m\n            \u001b[0mEmail\u001b[0m\n          \u001b[36m</label>\u001b[39m\n          \u001b[36m<input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-control\"\u001b[39m\n            \u001b[33mid\u001b[39m=\u001b[32m\"exampleEmail\"\u001b[39m\n            \u001b[33mname\u001b[39m=\u001b[32m\"email\"\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\"Enter your email\"\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\"email\"\u001b[39m\n          \u001b[36m/>\u001b[39m\n        \u001b[36m</div>\u001b[39m\n        \u001b[36m<div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"mb-3\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[36m<label\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-label\"\u001b[39m\n            \u001b[33mfor\u001b[39m=\u001b[32m\"examplePassword\"\u001b[39m\n          \u001b[36m>\u001b[39m\n            \u001b[0mPassword\u001b[0m\n          \u001b[36m</label>\u001b[39m\n          \u001b[36m<input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-control\"\u001b[39m\n            \u001b[33mid\u001b[39m=\u001b[32m\"examplePassword\"\u001b[39m\n            \u001b[33mname\u001b[39m=\u001b[32m\"password\"\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\"Enter your password \"\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\"password\"\u001b[39m\n          \u001b[36m/>\u001b[39m\n        \u001b[36m</div>\u001b[39m\n        \u001b[36m<button\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"btn btn-primary\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[0mSign In\u001b[0m\n        \u001b[36m</button>\u001b[39m\n      \u001b[36m</form>\u001b[39m\n    \u001b[36m</div>\u001b[39m\n    \u001b[36m<footer>\u001b[39m\n      \u001b[36m<p>\u001b[39m\n        \u001b[0mCopyright @ 2023\u001b[0m\n      \u001b[36m</p>\u001b[39m\n    \u001b[36m</footer>\u001b[39m\n    \u001b[36m<div\u001b[39m\n      \u001b[33mdata-testid\u001b[39m=\u001b[32m\"location-display\"\u001b[39m\n    \u001b[36m>\u001b[39m\n      \u001b[0m/\u001b[0m\n    \u001b[36m</div>\u001b[39m\n  \u001b[36m</div>\u001b[39m\n\u001b[36m</body>\u001b[39m"
+          ],
+          "location": {
+            "line": 162,
+            "column": 27
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " Login form doğru email, yanlış password ile doldurulunca error sayfasına yönleniyor",
+          "status": "failed",
+          "title": "Login form doğru email, yanlış password ile doldurulunca error sayfasına yönleniyor",
+          "duration": 1222,
+          "failureMessages": [
+            "Unable to find an element with the text: /error. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.\n\nIgnored nodes: comments, script, style\n\u001b[36m<body>\u001b[39m\n  \u001b[36m<div>\u001b[39m\n    \u001b[36m<header>\u001b[39m\n      \u001b[36m<h1>\u001b[39m\n        \u001b[0mWiStore Products\u001b[0m\n      \u001b[36m</h1>\u001b[39m\n      \u001b[36m<button\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\"btn btn-primary\"\u001b[39m\n        \u001b[33mtype\u001b[39m=\u001b[32m\"button\"\u001b[39m\n      \u001b[36m>\u001b[39m\n        \u001b[0mLogin\u001b[0m\n      \u001b[36m</button>\u001b[39m\n    \u001b[36m</header>\u001b[39m\n    \u001b[36m<div\u001b[39m\n      \u001b[33mclass\u001b[39m=\u001b[32m\"content-section\"\u001b[39m\n    \u001b[36m>\u001b[39m\n      \u001b[36m<form\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\"\"\u001b[39m\n      \u001b[36m>\u001b[39m\n        \u001b[36m<div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"mb-3\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[36m<label\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-label\"\u001b[39m\n            \u001b[33mfor\u001b[39m=\u001b[32m\"exampleEmail\"\u001b[39m\n          \u001b[36m>\u001b[39m\n            \u001b[0mEmail\u001b[0m\n          \u001b[36m</label>\u001b[39m\n          \u001b[36m<input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-control\"\u001b[39m\n            \u001b[33mid\u001b[39m=\u001b[32m\"exampleEmail\"\u001b[39m\n            \u001b[33mname\u001b[39m=\u001b[32m\"email\"\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\"Enter your email\"\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\"email\"\u001b[39m\n          \u001b[36m/>\u001b[39m\n        \u001b[36m</div>\u001b[39m\n        \u001b[36m<div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"mb-3\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[36m<label\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-label\"\u001b[39m\n            \u001b[33mfor\u001b[39m=\u001b[32m\"examplePassword\"\u001b[39m\n          \u001b[36m>\u001b[39m\n            \u001b[0mPassword\u001b[0m\n          \u001b[36m</label>\u001b[39m\n          \u001b[36m<input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-control\"\u001b[39m\n            \u001b[33mid\u001b[39m=\u001b[32m\"examplePassword\"\u001b[39m\n            \u001b[33mname\u001b[39m=\u001b[32m\"password\"\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\"Enter your password \"\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\"password\"\u001b[39m\n          \u001b[36m/>\u001b[39m\n        \u001b[36m</div>\u001b[39m\n        \u001b[36m<button\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"btn btn-primary\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[0mSign In\u001b[0m\n        \u001b[36m</button>\u001b[39m\n      \u001b[36m</form>\u001b[39m\n    \u001b[36m</div>\u001b[39m\n    \u001b[36m<footer>\u001b[39m\n      \u001b[36m<p>\u001b[39m\n        \u001b[0mCopyright @ 2023\u001b[0m\n      \u001b[36m</p>\u001b[39m\n    \u001b[36m</footer>\u001b[39m\n    \u001b[36m<div\u001b[39m\n      \u001b[33mdata-testid\u001b[39m=\u001b[32m\"location-display\"\u001b[39m\n    \u001b[36m>\u001b[39m\n      \u001b[0m/\u001b[0m\n    \u001b[36m</div>\u001b[39m\n  \u001b[36m</div>\u001b[39m\n\u001b[36m</body>\u001b[39m\n\nIgnored nodes: comments, script, style\n\u001b[36m<body>\u001b[39m\n  \u001b[36m<div>\u001b[39m\n    \u001b[36m<header>\u001b[39m\n      \u001b[36m<h1>\u001b[39m\n        \u001b[0mWiStore Products\u001b[0m\n      \u001b[36m</h1>\u001b[39m\n      \u001b[36m<button\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\"btn btn-primary\"\u001b[39m\n        \u001b[33mtype\u001b[39m=\u001b[32m\"button\"\u001b[39m\n      \u001b[36m>\u001b[39m\n        \u001b[0mLogin\u001b[0m\n      \u001b[36m</button>\u001b[39m\n    \u001b[36m</header>\u001b[39m\n    \u001b[36m<div\u001b[39m\n      \u001b[33mclass\u001b[39m=\u001b[32m\"content-section\"\u001b[39m\n    \u001b[36m>\u001b[39m\n      \u001b[36m<form\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\"\"\u001b[39m\n      \u001b[36m>\u001b[39m\n        \u001b[36m<div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"mb-3\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[36m<label\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-label\"\u001b[39m\n            \u001b[33mfor\u001b[39m=\u001b[32m\"exampleEmail\"\u001b[39m\n          \u001b[36m>\u001b[39m\n            \u001b[0mEmail\u001b[0m\n          \u001b[36m</label>\u001b[39m\n          \u001b[36m<input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-control\"\u001b[39m\n            \u001b[33mid\u001b[39m=\u001b[32m\"exampleEmail\"\u001b[39m\n            \u001b[33mname\u001b[39m=\u001b[32m\"email\"\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\"Enter your email\"\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\"email\"\u001b[39m\n          \u001b[36m/>\u001b[39m\n        \u001b[36m</div>\u001b[39m\n        \u001b[36m<div\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"mb-3\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[36m<label\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-label\"\u001b[39m\n            \u001b[33mfor\u001b[39m=\u001b[32m\"examplePassword\"\u001b[39m\n          \u001b[36m>\u001b[39m\n            \u001b[0mPassword\u001b[0m\n          \u001b[36m</label>\u001b[39m\n          \u001b[36m<input\u001b[39m\n            \u001b[33mclass\u001b[39m=\u001b[32m\"form-control\"\u001b[39m\n            \u001b[33mid\u001b[39m=\u001b[32m\"examplePassword\"\u001b[39m\n            \u001b[33mname\u001b[39m=\u001b[32m\"password\"\u001b[39m\n            \u001b[33mplaceholder\u001b[39m=\u001b[32m\"Enter your password \"\u001b[39m\n            \u001b[33mtype\u001b[39m=\u001b[32m\"password\"\u001b[39m\n          \u001b[36m/>\u001b[39m\n        \u001b[36m</div>\u001b[39m\n        \u001b[36m<button\u001b[39m\n          \u001b[33mclass\u001b[39m=\u001b[32m\"btn btn-primary\"\u001b[39m\n        \u001b[36m>\u001b[39m\n          \u001b[0mSign In\u001b[0m\n        \u001b[36m</button>\u001b[39m\n      \u001b[36m</form>\u001b[39m\n    \u001b[36m</div>\u001b[39m\n    \u001b[36m<footer>\u001b[39m\n      \u001b[36m<p>\u001b[39m\n        \u001b[0mCopyright @ 2023\u001b[0m\n      \u001b[36m</p>\u001b[39m\n    \u001b[36m</footer>\u001b[39m\n    \u001b[36m<div\u001b[39m\n      \u001b[33mdata-testid\u001b[39m=\u001b[32m\"location-display\"\u001b[39m\n    \u001b[36m>\u001b[39m\n      \u001b[0m/\u001b[0m\n    \u001b[36m</div>\u001b[39m\n  \u001b[36m</div>\u001b[39m\n\u001b[36m</body>\u001b[39m"
+          ],
+          "location": {
+            "line": 162,
+            "column": 27
+          }
+        }
+      ],
+      "startTime": 1704256648024,
+      "endTime": 1704256651866,
+      "status": "failed",
+      "message": "",
+      "name": "/home/projects/vitejs-vite-bjbewm/src/__tests__/index.test.jsx"
+    }
+  ]
+}
